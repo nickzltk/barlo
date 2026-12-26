@@ -4,14 +4,11 @@ Barlo is a reinforcement-learning policy that plays Balatro. It buys from the
 shop, opens boosters and picks cards, and plays and discards hands. It is a
 16.4M-parameter transformer small enough to run locally on your computer.
 
-The video below shows Barlo winning a Black deck Gold stake run with
+The video below shows Barlo winning a Black deck Gold stake run with the
 [Barlo Client](https://github.com/nickzltk/barlo-client). The desktop client is
 the easiest way to play with Barlo or the supported community models. Alternatively, you can and evaluate Barlo with the commands in the [quickstart](#quickstart) of this document.
 
-
-https://github.com/user-attachments/assets/de5516bd-b6fd-4263-bf99-6ca6eed1763f
-
-
+https://github.com/user-attachments/assets/2523e7ba-bbb2-4bb1-bdf5-51b1138e557f
 
 Barlo wins about 38% across all 15 decks on Gold stake (around 50% on Blue deck, and 14% on Black deck), and close to 100% on White stake.
 
