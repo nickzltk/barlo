@@ -6,14 +6,14 @@ shop, opens boosters and picks cards, and plays and discards hands. It is a
 
 The video below shows Barlo winning a Black deck Gold stake run with
 [Barlo Client](https://github.com/nickzltk/barlo-client). The desktop client is
-the easiest way to play against Barlo or the supported community models.
+the easiest way to play with Barlo or the supported community models. Alternatively, you can and evaluate Barlo with the commands in the [quickstart](#quickstart) of this document.
 
-https://github.com/user-attachments/assets/f0567fb0-c882-43cc-91cb-566cacb7d1c7
 
-As far as we know, this is the first non-LLM AI to beat Black deck on Gold
-stake. Barlo wins about 14% of Black deck Gold games, about 38% averaged across
-all 15 decks on Gold stake (around 50% on Blue deck), and close to 100% on
-White stake.
+https://github.com/user-attachments/assets/de5516bd-b6fd-4263-bf99-6ca6eed1763f
+
+
+
+Barlo wins about 38% across all 15 decks on Gold stake (around 50% on Blue deck, and 14% on Black deck), and close to 100% on White stake.
 
 ## Results
 
@@ -95,9 +95,7 @@ game.
 ## Models
 
 Weights live on Hugging Face at
-[`nickzltk/barlo`](https://huggingface.co/nickzltk/barlo); attributed format
-conversions of community models live at
-[`nickzltk/barlo-client-community`](https://huggingface.co/nickzltk/barlo-client-community).
+[`nickzltk/barlo`](https://huggingface.co/nickzltk/barlo).
 `models/registry.json` pins each file, revision, and SHA-256; binaries are not
 committed to git. Model cards and raw results are in [`models/`](models/).
 
